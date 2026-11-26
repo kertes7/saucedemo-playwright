@@ -1,0 +1,15 @@
+{
+  "name": "saucedemo-playwright-pom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ПР3 ЯТПЗ: автотести інтернет-магазину saucedemo на Playwright + TypeScript (POM)",
+  "scripts": {
+    "test": "playwright test",
+    "test:repeat": "playwright test --repeat-each=3",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "typescript": "^7.0.2"
+  }
+}
